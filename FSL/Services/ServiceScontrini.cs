@@ -1,3 +1,4 @@
+using FSL.Data;
 namespace FSL.Services
 {
     public class ServiceScontrini : IServiceScontrini
